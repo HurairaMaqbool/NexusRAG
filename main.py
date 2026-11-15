@@ -20,6 +20,8 @@ app, config = create_application()
 if __name__ == "__main__":
     import uvicorn
 
+import utils.transport
+import utils.session
     host = os.getenv("API_HOST", "127.0.0.1").strip() or "127.0.0.1"
     if config.app_env != "dev" and host in ("0.0.0.0", "::"):
         print(

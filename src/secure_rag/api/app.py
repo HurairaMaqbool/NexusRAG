@@ -24,6 +24,8 @@ from secure_rag.auth.constants import ROLE_ACCESS_MAPPING, can_ingest
 from secure_rag.auth.service import AuthService
 from secure_rag.core.config import DEFAULT_CONFIG
 from secure_rag.core.errors import (
+import utils.transport
+import utils.session
     AuthenticationError,
     AuthorizationError,
     DocumentValidationError,
